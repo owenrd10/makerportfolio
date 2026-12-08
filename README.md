@@ -1,7 +1,7 @@
 # Owen Daum — Projects
 
 ## Language-Conditioned Aircraft Goal Prediction — Georgia Tech
-###See this link for my work with Dr. Sarah H.Q. Li!
+### See this link for my work with Dr. Sarah H.Q. Li!
 I developed the results visualization for a Georgia Tech study showing that pilot radio calls improve aircraft goal prediction in non-towered airspace. I'm now building models that predict the right radio call for each stage of flight, plus a signal-temporal-logic simulator to test them.
 [Project page](https://robotdangerlab.me.gatech.edu/projects/language-conditioned-goal-prediction/#:~:text=Improved%20Accuracy%20and,developing%20this%20visualization)
 
