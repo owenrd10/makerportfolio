@@ -1,9 +1,9 @@
 # Owen Daum — Projects
 
 ## Language-Conditioned Aircraft Goal Prediction — Georgia Tech
-### [See this link for my work with Dr. Sarah H.Q. Li](https://robotdangerlab.me.gatech.edu/projects/language-conditioned-goal-prediction/#:~:text=Improved%20Accuracy%20and,developing%20this%20visualization)
+### [See this link for my work with Dr. Sarah H.Q. Li](https://robotdangerlab.me.gatech.edu/projects/language-conditioned-goal-prediction/#:~:text=Improved%20Accuracy%20and%20Precision)
 I developed the results visualization for a Georgia Tech study showing that pilot radio calls improve aircraft goal prediction in non-towered airspace. I'm now building models that predict the right radio call for each stage of flight, plus a signal-temporal-logic simulator to test them.
-[Project page](https://robotdangerlab.me.gatech.edu/projects/language-conditioned-goal-prediction/#:~:text=Improved%20Accuracy%20and,developing%20this%20visualization)
+[Project page](https://robotdangerlab.me.gatech.edu/projects/language-conditioned-goal-prediction/#:~:text=Improved%20Accuracy%20and%20Precision)
 
 ## RogerThat — Congressional App Challenge Winner (GA-05, 2025)
 A mobile app that lets pilots practice air traffic control radio communication anywhere, in a low-stress setting.
